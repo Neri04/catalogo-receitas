@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS receitas (
+  id SERIAL PRIMARY KEY,
+  nome VARCHAR(100) NOT NULL,
+  ingredientes TEXT NOT NULL,
+  modo_preparo TEXT NOT NULL,
+  criado_em TIMESTAMP DEFAULT NOW()
+);
